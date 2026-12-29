@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de" data-l="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>yxnnick9 Texture Studio</title>
+<meta name="description" content="Minecraft-Mod für Fabric: eigene Himmel, Texturen, HUD und mehr. Hier gibt es immer die neueste Version.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b1420">
+<meta property="og:type" content="website">
+<meta property="og:title" content="yxnnick9 Texture Studio">
+<meta property="og:description" content="Minecraft-Mod für Fabric. Hier gibt es immer die neueste Version.">
+<meta property="og:url" content="https://yxnnick9.github.io/texture-studio/">
+<meta property="og:image" content="https://yxnnick9.github.io/texture-studio/bilder/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://yxnnick9.github.io/texture-studio/">
+<link rel="icon" href="bilder/logo.png">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <img id="sky" class="sky" src="bilder/wald.jpg" alt="" width="2000" height="1125" fetchpriority="high">
+  <nav class="nav">
+    <a class="brand" href="#top"><img src="bilder/logo.png" alt="" width="32" height="32">Texture Studio</a>
+    <span class="links">
+      <a href="#neu"><span lang="de">Neuigkeiten</span><span lang="en">What’s new</span></a>
+      <a href="#installieren"><span lang="de">Installieren</span><span lang="en">Install</span></a>
+      <a href="#versionen"><span lang="de">Ältere Versionen</span><span lang="en">Older versions</span></a>
+    </span>
+    <button id="lang" type="button"><span lang="de">English</span><span lang="en">Deutsch</span></button>
+  </nav>
+  <div class="lead">
+    <h1>yxnnick9 Texture Studio</h1>
+    <p class="sub"><span lang="de">Bau dir Himmel, Texturen und HUD in Minecraft so, wie du sie willst. Direkt im Spiel, mit einer Taste.</span><span lang="en">Make the sky, textures and HUD of Minecraft look the way you want. Right in the game, with one key.</span></p>
+    <div class="get" id="get">
+      <a class="btn" href="https://github.com/yxnnick9/texture-studio/releases/latest" rel="noopener"><b><span lang="de">Neueste Version herunterladen</span><span lang="en">Download the newest version</span></b></a>
+    </div>
+    <p class="state" id="state" role="status"><span lang="de">Fabric-Mod, kostenlos</span><span lang="en">Fabric mod, free</span></p>
+  </div>
+  <div class="try">
+    <p><span lang="de">Diesen Himmel hat die Mod aus einem Satz gemalt:</span><span lang="en">The mod painted this sky from one sentence:</span></p>
+    <div class="chips" id="chips">
+      <button type="button" data-sky="wald" data-bg="#1b1420" aria-pressed="true"><span lang="de">„Wald bei Sonnenuntergang mit Vögeln“</span><span lang="en">“forest at sunset with birds”</span></button>
+      <button type="button" data-sky="berge" data-bg="#0b151c" aria-pressed="false"><span lang="de">„Berge bei Nacht mit Polarlicht“</span><span lang="en">“mountains at night with northern lights”</span></button>
+      <button type="button" data-sky="stadt" data-bg="#11121f" aria-pressed="false"><span lang="de">„Stadt bei Nacht mit Feuerwerk“</span><span lang="en">“city at night with fireworks”</span></button>
+      <button type="button" data-sky="schiffe" data-bg="#111a2f" data-since="1.15.0" aria-pressed="false" hidden><span lang="de">„blauer Nachthimmel mit Raumschiffen“</span><span lang="en">“blue night sky with spaceships”</span></button>
+      <button type="button" data-sky="inseln" data-bg="#1a2438" data-since="1.15.0" aria-pressed="false" hidden><span lang="de">„blauer Himmel mit schwebenden Inseln“</span><span lang="en">“blue sky with floating islands”</span></button>
+      <button type="button" data-sky="wale" data-bg="#2a1024" data-since="1.15.0" aria-pressed="false" hidden><span lang="de">„pinker Sonnenuntergang mit Walen“</span><span lang="en">“pink sunset with whales”</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band news" id="neu">
+  <div class="wrap two">
+    <div>
+      <h2><span lang="de">Neu in </span><span lang="en">New in </span><span id="ver"><span lang="de">der neuesten Version</span><span lang="en">the newest version</span></span></h2>
+      <p class="dim" id="when"></p>
+      <p class="dim"><span lang="de">Diese Seite holt sich die neueste Version bei jedem Besuch von selbst. Der Link bleibt immer gleich.</span><span lang="en">This page looks up the newest version on every visit. The link never changes.</span></p>
+    </div>
+    <div id="changes"><p><a href="https://github.com/yxnnick9/texture-studio/releases/latest" rel="noopener"><span lang="de">Alle Änderungen bei GitHub ansehen</span><span lang="en">See all changes on GitHub</span></a></p></div>
+  </div>
+</section>
+
+<section class="band" id="kann">
+  <div class="wrap">
+    <h2><span lang="de">Was du damit machen kannst</span><span lang="en">What you can do with it</span></h2>
+    <div class="feat">
+      <figure class="big"><img src="bilder/fenster.jpg" alt="" width="1228" height="730" loading="lazy"><figcaption><b><span lang="de">Himmel aus einem Satz</span><span lang="en">A sky from one sentence</span></b><span lang="de">Schreib, was du sehen willst, und die Mod malt es. Fotos kannst du auch einbauen, der Hintergrund wird automatisch entfernt. Alles passiert auf deinem PC.</span><span lang="en">Write what you want to see and the mod paints it. You can add photos too, their background is removed for you. All of it happens on your PC.</span></figcaption></figure>
+      <figure><img src="bilder/totems.jpg" alt="" width="1000" height="625" loading="lazy"><figcaption><b>Totem Counter</b><span lang="de">Neben jedem Namen steht, wie viele Totems der Spieler schon gepoppt hat.</span><span lang="en">Next to every name you see how many totems the player has popped.</span></figcaption></figure>
+      <figure><img src="bilder/mods.jpg" alt="" width="1000" height="625" loading="lazy"><figcaption><b><span lang="de">Viele kleine Mods in einer</span><span lang="en">Many small mods in one</span></b><span lang="de">Fadenkreuz, Hitboxen, Rüstungs-HUD, Schild-Status, Songtext und mehr, alles einzeln an- und ausschaltbar.</span><span lang="en">Crosshair, hitboxes, armor HUD, shield status, song lyrics and more, each with its own switch.</span></figcaption></figure>
+    </div>
+    <ul class="also">
+      <li><b><span lang="de">Texturepacks mischen</span><span lang="en">Mix texture packs</span></b><span lang="de">Das Schwert aus dem einen Pack, die Herzen aus dem anderen.</span><span lang="en">The sword of one pack, the hearts of another.</span></li>
+      <li><b><span lang="de">HUD verschieben</span><span lang="en">Move the HUD</span></b><span lang="de">Hotbar, Herzen, Chat und Scoreboard mit der Maus hinziehen, wo du sie willst.</span><span lang="en">Drag hotbar, hearts, chat and scoreboard to where you want them.</span></li>
+      <li><b><span lang="de">Skins bearbeiten</span><span lang="en">Edit skins</span></b><span lang="de">Mit Ebenen, 3D-Vorschau und eigener Galerie.</span><span lang="en">With layers, 3D preview and your own gallery.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band light" id="installieren">
+  <div class="wrap two">
+    <h2><span lang="de">So installierst du sie</span><span lang="en">How to install it</span></h2>
+    <ol>
+      <li><b><span lang="de">Fabric einrichten</span><span lang="en">Set up Fabric</span></b><span lang="de">Du brauchst den <a href="https://fabricmc.net/use/installer/" rel="noopener">Fabric Loader</a> und die <a href="https://modrinth.com/mod/fabric-api" rel="noopener">Fabric API</a>. Clients, die Fabric schon mitbringen, gehen auch.</span><span lang="en">You need the <a href="https://fabricmc.net/use/installer/" rel="noopener">Fabric Loader</a> and the <a href="https://modrinth.com/mod/fabric-api" rel="noopener">Fabric API</a>. Clients that come with Fabric work too.</span></li>
+      <li><b><span lang="de">Datei für deine Minecraft-Version laden</span><span lang="en">Download the file for your Minecraft version</span></b><span lang="de"><a href="#top">Oben auf dieser Seite</a> gibt es einen Knopf für jede Version.</span><span lang="en">There is a button for every version <a href="#top">at the top of this page</a>.</span></li>
+      <li><b><span lang="de">In den Ordner „mods“ legen</span><span lang="en">Put it into the “mods” folder</span></b><span lang="de">Hast du schon eine ältere Version, nimm sie vorher heraus. Deine Einstellungen bleiben erhalten.</span><span lang="en">If you have an older version, take it out first. Your settings are kept.</span></li>
+      <li><b><span lang="de">Spiel starten und <kbd>B</kbd> drücken</span><span lang="en">Start the game and press <kbd>B</kbd></span></b><span lang="de">Spätere Updates gehen auch im Spiel, unter Mods &gt; Updates.</span><span lang="en">Later updates also work in the game, under Mods &gt; Updates.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="versionen">
+  <div class="wrap">
+    <h2><span lang="de">Ältere Versionen</span><span lang="en">Older versions</span></h2>
+    <div id="old"><p><a href="https://github.com/yxnnick9/texture-studio/releases" rel="noopener"><span lang="de">Alle Versionen bei GitHub</span><span lang="en">All versions on GitHub</span></a></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p><span lang="de">Lade die Mod nur von hier oder von <a href="https://github.com/yxnnick9/texture-studio/releases" rel="noopener">GitHub</a>. Diese Seite nutzt keine Cookies, keine Werbung und keine Statistik. Sie liegt bei GitHub und fragt dort nach der neuesten Version; GitHub sieht dabei wie jeder Server deine IP-Adresse.</span><span lang="en">Only download the mod from here or from <a href="https://github.com/yxnnick9/texture-studio/releases" rel="noopener">GitHub</a>. This page uses no cookies, no ads and no statistics. It is hosted by GitHub and asks there for the newest version; like every server, GitHub sees your IP address.</span></p>
+    <p><span lang="de">Alle Rechte vorbehalten. Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft genehmigt und nicht mit ihnen verbunden.</span><span lang="en">All rights reserved. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></p>
+  </div>
+</footer>
+<script src="seite.js"></script>
+</body>
+</html>
